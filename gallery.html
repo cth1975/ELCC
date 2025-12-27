@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="ELCC Photo Gallery - View photos from our events, member cars, and Lotus gatherings in the Pacific Northwest.">
+  <title>Gallery | Evergreen Lotus Car Club</title>
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="css/main.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <!-- Favicon (placeholder) -->
+  <link rel="icon" type="image/x-icon" href="images/favicon.ico">
+</head>
+<body>
+
+  <!-- Skip to main content -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- Navigation -->
+  <nav class="main-nav">
+    <div class="nav-container">
+      <a href="index.html" class="logo">
+        <img src="images/logo.png" alt="ELCC Logo">
+        <span class="logo-text">ELCC</span>
+      </a>
+
+      <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">☰</button>
+
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="events.html">Events</a></li>
+        <li><a href="newsletters.html">Newsletters</a></li>
+        <li><a href="gallery.html" class="active">Gallery</a></li>
+        <li><a href="about.html">About</a></li>
+      </ul>
+
+      <div class="social-links">
+        <a href="#" aria-label="Facebook">📘</a>
+        <a href="#" aria-label="Instagram">📷</a>
+        <a href="mailto:web@elcc.org" aria-label="Email">✉️</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main Content -->
+  <main id="main-content">
+
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Photo Gallery</h1>
+          <p class="hero-tagline">Capturing the spirit of Lotus in the Pacific Northwest</p>
+          <p>Events, member cars, and memorable moments from the ELCC community</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery Filters (Optional) -->
+    <section class="section section-light">
+      <div class="container">
+        <div class="text-center mb-lg">
+          <h2 class="mb-md">Browse Photos</h2>
+          <div style="display: flex; gap: var(--spacing-sm); justify-content: center; flex-wrap: wrap;">
+            <button class="btn btn-secondary filter-btn active" data-filter="all">All Photos</button>
+            <button class="btn btn-secondary filter-btn" data-filter="events">Events</button>
+            <button class="btn btn-secondary filter-btn" data-filter="cars">Member Cars</button>
+            <button class="btn btn-secondary filter-btn" data-filter="track">Track Days</button>
+          </div>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="gallery-grid">
+
+          <!-- Gallery items with placeholder images -->
+          <!-- In production, replace these with actual images -->
+
+          <div class="gallery-item" data-category="events">
+            <div style="background-color: #e0e0e0; height: 100%; display: flex; align-items: center; justify-content: center; color: #666;">
+              📷<br>Event Photo 1
+            </div>
+            <div class="gallery-item-overlay">
+              <p>Spring Cascade Drive 2024</p>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="cars">
+            <div style="background-color: #d0d0d0; height: 100%; display: flex; align-items: center; justify-content: center; color: #666;">
+              🚗<br>Lotus Elise
+            </div>
+            <div class="gallery-item-overlay">
+              <p>Member's 2005 Lotus Elise</p>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="track">
+            <div style="background-color: #c0c0c0; height: 100%; display: flex; align-items: center; justify-content: center; color: #666;">
+              🏁<br>Track Day
+            </div>
+            <div class="gallery-item-overlay">
+              <p>Ridge Motorsports 2023</p>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="events">
+            <div style="background-color: #b0b0b0; height: 100%; display: flex; align-items: center; justify-content: center; color: #666;">
+              📷<br>Group Photo
+            </div>
+            <div class="gallery-item-overlay">
+              <p>Annual Meeting 2023</p>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="cars">
+            <div style="background-color: #a0a0a0; height: 100%; display: flex; align-items: center; justify-content: center; color: #666;">
+              🚗<br>Lotus Evora
+            </div>
+            <div class="gallery-item-overlay">
+              <p>Member's Evora GT</p>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="events">
+            <div style="background-color: #e5e5e5; height: 100%; display: flex; align-items: center; justify-content: center; color: #666;">
+              📷<br>Car Show
+            </div>
+            <div class="gallery-item-overlay">
+              <p>British Car Show 2023</p>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="track">
+            <div style="background-color: #d5d5d5; height: 100%; display: flex; align-items: center; justify-content: center; color: #666;">
+              🏁<br>On Track
+            </div>
+            <div class="gallery-item-overlay">
+              <p>Pacific Raceways</p>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="cars">
+            <div style="background-color: #c5c5c5; height: 100%; display: flex; align-items: center; justify-content: center; color: #666;">
+              🚗<br>Lotus Elan
+            </div>
+            <div class="gallery-item-overlay">
+              <p>Classic 1967 Elan S3</p>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="events">
+            <div style="background-color: #b5b5b5; height: 100%; display: flex; align-items: center; justify-content: center; color: #666;">
+              📷<br>Scenic Drive
+            </div>
+            <div class="gallery-item-overlay">
+              <p>North Cascades Loop</p>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="cars">
+            <div style="background-color: #a5a5a5; height: 100%; display: flex; align-items: center; justify-content: center; color: #666;">
+              🚗<br>Lotus Exige
+            </div>
+            <div class="gallery-item-overlay">
+              <p>Member's Exige S</p>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="track">
+            <div style="background-color: #e8e8e8; height: 100%; display: flex; align-items: center; justify-content: center; color: #666;">
+              🏁<br>Grid Shot
+            </div>
+            <div class="gallery-item-overlay">
+              <p>Track Day Lineup</p>
+            </div>
+          </div>
+
+          <div class="gallery-item" data-category="events">
+            <div style="background-color: #d8d8d8; height: 100%; display: flex; align-items: center; justify-content: center; color: #666;">
+              📷<br>BBQ Social
+            </div>
+            <div class="gallery-item-overlay">
+              <p>Summer BBQ 2023</p>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Placeholder Note -->
+        <div class="placeholder mt-xl">
+          <h3>📸 Photo Placeholder Grid</h3>
+          <p>The gallery above shows placeholder boxes. Replace with actual images:</p>
+          <div class="integration-note">
+            <strong>To add real photos:</strong><br>
+            1. Add high-quality images to the <code>images/gallery/</code> folder<br>
+            2. Update the gallery items in this HTML file with proper <code>&lt;img&gt;</code> tags<br>
+            3. Use the <code>loading="lazy"</code> attribute for performance<br>
+            4. Recommended size: 800x600px or similar 4:3 ratio<br>
+            <br>
+            <strong>Alternative:</strong> Use a service like Cloudinary, Flickr, or Google Photos embed
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Upload Photos Section -->
+    <section class="section section-dark text-center">
+      <div class="container">
+        <h2>Share Your Photos</h2>
+        <p class="mb-lg">Members can contribute photos from events, car meets, and their own Lotus adventures</p>
+        <a href="mailto:web@elcc.org?subject=Gallery Photo Submission" class="btn btn-primary btn-large">
+          Submit Photos
+        </a>
+        <p class="mt-md" style="color: rgba(255,255,255,0.7);">
+          <em>Please include captions and event details with your submissions</em>
+        </p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" aria-label="Close lightbox">×</button>
+    <div class="lightbox-content">
+      <img src="" alt="Gallery image" id="lightbox-img">
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="main-footer">
+    <div class="footer-content">
+
+      <div class="footer-section">
+        <h3>Evergreen Lotus Car Club</h3>
+        <p>A Puget Sound-based club for Lotus owners and enthusiasts since 1984.</p>
+        <p class="mt-md">Lotus ownership is not required for membership.</p>
+      </div>
+
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="membership.html">Membership</a></li>
+          <li><a href="events.html">Events</a></li>
+          <li><a href="newsletters.html">Newsletters</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-section">
+        <h3>Connect With Us</h3>
+        <p>Stay connected with the ELCC community</p>
+        <div class="footer-social">
+          <a href="#" aria-label="Facebook">📘</a>
+          <a href="#" aria-label="Instagram">📷</a>
+          <a href="mailto:web@elcc.org" aria-label="Email">✉️</a>
+        </div>
+        <p class="mt-md">
+          <a href="mailto:web@elcc.org">web@elcc.org</a>
+        </p>
+      </div>
+
+    </div>
+
+    <div class="container">
+      <div class="footer-bottom">
+        <p>&copy; 1984-2024 Evergreen Lotus Car Club. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to Top Button -->
+  <button class="back-to-top" aria-label="Back to top">↑</button>
+
+  <!-- JavaScript -->
+  <script src="js/main.js" defer></script>
+  <script src="js/gallery.js" defer></script>
+
+</body>
+</html>
